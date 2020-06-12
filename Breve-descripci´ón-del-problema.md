@@ -1,5 +1,3 @@
-**Breve descripción:**
-
 Se busca crear un juego del estilo multijugador familiar, el cual contará con un mínimo de dos jugadores y un máximo de 4. El juego constará de un tablero, y dados para que al lanzarlos cada jugador pueda moverse a traves del tablero, el cual estará dividido en caminos o en zonas que se caracterizan por el uso de distintas estructuras de datos las cuales cambiarán la manera en la que se moverán los jugadores y estas a su vez se dividen en casillas de distintos colores y funciones.
 
 Seguidamente se especificará la función de las casillas y caminos:
